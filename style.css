@@ -1,0 +1,43 @@
+body{
+   background: #010405;
+background: radial-gradient(circle, rgba(1, 4, 5, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+ 
+
+.container{
+    background-color: white ;
+    width: 360px;
+    height: 300px;
+    border: 1px black solid;
+    margin-left: 500px;
+    margin-top: 200px;
+    padding-left: 20px;
+    padding-top: 10px;
+    position: absolute;
+    
+}
+input{
+    border: none;
+    outline:none;
+    
+    text-decoration: underline;
+    left: 20px;
+    
+}
+
+
+a{
+    color: rgb(52, 121, 145);
+}
+ 
+
+button{
+    width: 125px;
+    height: 20px;
+    position: relative;
+    left: 100px   
+}
+button:hover{
+    background-color: rgb(96, 134, 134);
+    transition: 3s ease-in;
+}
